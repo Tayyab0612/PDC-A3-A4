@@ -1,0 +1,579 @@
+{
+ "student": {
+  "name": "M. Tayyab Amir",
+  "roll": "SP23-BCS-066",
+  "section": "BCS-8B",
+  "instructor": "Ma'am Anum Zahra",
+  "github": "[[github.com/<username>/pdc-a234-sp23-bcs-066]]",
+  "date": "15 December 2026"
+ },
+ "repo": "D:\\8th\\PDC\\Assignments\\SP23-BCS-066\\pdc-a234-sp23-bcs-066",
+ "p1": {
+  "seq_median": 1.4711,
+  "seq_runs": [
+   1.1486,
+   1.4711,
+   1.4776,
+   1.4448,
+   1.4285,
+   2.0639,
+   2.0377
+  ],
+  "dp": [
+   {
+    "n": 1,
+    "median": 1.8524,
+    "runs": [
+     1.8266,
+     1.8602,
+     1.8076,
+     1.8524,
+     1.6993,
+     2.5374,
+     2.5201
+    ],
+    "speedup": 1.0,
+    "efficiency": 1.0
+   },
+   {
+    "n": 2,
+    "median": 1.0438,
+    "runs": [
+     1.0438,
+     1.0576,
+     1.0045,
+     1.0043,
+     1.0185,
+     1.5977,
+     1.5821
+    ],
+    "speedup": 1.7746694769112856,
+    "efficiency": 0.8873347384556428
+   },
+   {
+    "n": 4,
+    "median": 0.7159,
+    "runs": [
+     0.6972,
+     0.7054,
+     0.7444,
+     0.7159,
+     0.6987,
+     1.0816,
+     1.152
+    ],
+    "speedup": 2.587512222377427,
+    "efficiency": 0.6468780555943567
+   },
+   {
+    "n": 8,
+    "median": 0.5724,
+    "runs": [
+     0.5724,
+     0.5446,
+     0.5488,
+     0.5646,
+     0.5804,
+     0.8632,
+     0.9034
+    ],
+    "speedup": 3.2361984626135567,
+    "efficiency": 0.4045248078266946
+   }
+  ],
+  "th": [
+   {
+    "n": 1,
+    "median": 1.4483,
+    "runs": [
+     1.4483,
+     1.481,
+     1.4262,
+     1.4174,
+     1.2612,
+     2.0936,
+     2.1095
+    ],
+    "speedup": 1.2790167782917905,
+    "speedup_vs_t1": 1.0
+   },
+   {
+    "n": 2,
+    "median": 1.5493,
+    "runs": [
+     1.4154,
+     1.5229,
+     1.5493,
+     1.5079,
+     1.9706,
+     2.055,
+     2.0256
+    ],
+    "speedup": 1.1956367391725296,
+    "speedup_vs_t1": 0.9348092687019944
+   },
+   {
+    "n": 4,
+    "median": 1.5546,
+    "runs": [
+     1.4817,
+     1.5546,
+     1.509,
+     1.5276,
+     2.0248,
+     2.107,
+     2.0233
+    ],
+    "speedup": 1.1915605300398817,
+    "speedup_vs_t1": 0.9316222822591019
+   },
+   {
+    "n": 8,
+    "median": 1.5694,
+    "runs": [
+     1.4408,
+     1.5694,
+     1.5319,
+     1.535,
+     2.0682,
+     2.0263,
+     2.0304
+    ],
+    "speedup": 1.1803236905823882,
+    "speedup_vs_t1": 0.9228367528991972
+   }
+  ],
+  "pipe_median": 1.921,
+  "pipe_runs": [
+   1.7255,
+   1.921,
+   1.7733,
+   1.8278,
+   2.7567,
+   2.6853,
+   2.6647
+  ],
+  "pipe_throughput": 260281.10359187922,
+  "seq_throughput": 339881.72116103594,
+  "pipe_steady_throughput": 314445.6323501666,
+  "pipe_startup_s": 0.3258,
+  "pipe_active_s": 1.5901,
+  "pipe_stage_ms": {
+   "parse": 38.63199999999998,
+   "filter": 9.016000000000004,
+   "aggregate": 9.711999999999982
+  },
+  "pipe_chunks": 25,
+  "pipe_overlap_s": 0.3779999999999993,
+  "rounds": 7,
+  "summaries": {
+   "data_parallel": {
+    "roll": "SP23-BCS-066",
+    "mode": "data_parallel",
+    "num_workers": 4,
+    "elapsed_seconds": 0.716,
+    "total_lines": 500000,
+    "status_counts": {
+     "2xx": 409325,
+     "3xx": 25258,
+     "4xx": 50154,
+     "5xx": 15263
+    },
+    "top_ip": "50.177.189.82",
+    "top_ip_requests": 300
+   },
+   "pipeline": {
+    "roll": "SP23-BCS-066",
+    "mode": "pipeline",
+    "num_workers": 3,
+    "elapsed_seconds": 1.921,
+    "total_lines": 500000,
+    "status_counts": {
+     "2xx": 409325,
+     "3xx": 25258,
+     "4xx": 50154,
+     "5xx": 15263
+    },
+    "top_ip": "50.177.189.82",
+    "top_ip_requests": 300
+   },
+   "threaded": {
+    "roll": "SP23-BCS-066",
+    "mode": "threaded",
+    "num_workers": 4,
+    "elapsed_seconds": 1.555,
+    "total_lines": 500000,
+    "status_counts": {
+     "2xx": 409325,
+     "3xx": 25258,
+     "4xx": 50154,
+     "5xx": 15263
+    },
+    "top_ip": "50.177.189.82",
+    "top_ip_requests": 300
+   }
+  }
+ },
+ "p2": {
+  "result": {
+   "initial_leader": 4,
+   "kills": [
+    {
+     "killed": 4,
+     "survivors": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "new_leader": 3,
+     "highest_alive": 3,
+     "seconds_to_new_leader": 5.38,
+     "pass": true
+    },
+    {
+     "killed": 3,
+     "survivors": [
+      0,
+      1,
+      2
+     ],
+     "new_leader": 2,
+     "highest_alive": 2,
+     "seconds_to_new_leader": 6.44,
+     "pass": true
+    }
+   ]
+  },
+  "kills": [
+   {
+    "detect_s": 4.437999999998283,
+    "leader_s": 5.2519999999967695,
+    "agree_s": 5.379999999997381,
+    "lines": 53,
+    "key": [
+     "08:00:55.757  TEST   KILLING leader node4 (pid 1804) with SIGKILL/TerminateProcess",
+     "08:01:00.195  node3  missed heartbeat 3/3 from leader node4",
+     "08:01:00.195  node3  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.307  node0  missed heartbeat 3/3 from leader node4",
+     "08:01:00.308  node0  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.593  node1  missed heartbeat 3/3 from leader node4",
+     "08:01:00.593  node1  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.865  node2  missed heartbeat 3/3 from leader node4",
+     "08:01:00.865  node2  LEADER node4 DETECTED AS FAILED",
+     "08:01:01.009  node3  *** I am the LEADER (node3) -> send COORDINATOR to all",
+     "08:01:01.011  node0  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.014  node1  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.015  node2  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.137  TEST   all survivors ['node0', 'node1', 'node2', 'node3'] agree: NEW LEADER = node3 5.38s after the kill  [PASS: highest alive = node3, limit 10 s]"
+    ],
+    "block": [
+     "08:00:55.757  TEST   KILLING leader node4 (pid 1804) with SIGKILL/TerminateProcess",
+     "08:00:56.582  node3  missed heartbeat 1/3 from leader node4",
+     "08:00:56.694  node0  missed heartbeat 1/3 from leader node4",
+     "08:00:56.981  node1  missed heartbeat 1/3 from leader node4",
+     "08:00:57.252  node2  missed heartbeat 1/3 from leader node4",
+     "08:00:58.386  node3  missed heartbeat 2/3 from leader node4",
+     "08:00:58.498  node0  missed heartbeat 2/3 from leader node4",
+     "08:00:58.785  node1  missed heartbeat 2/3 from leader node4",
+     "08:00:59.058  node2  missed heartbeat 2/3 from leader node4",
+     "08:01:00.195  node3  missed heartbeat 3/3 from leader node4",
+     "08:01:00.195  node3  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.196  node3  START ELECTION (leader node4 failed)",
+     "08:01:00.196  node3  send ELECTION to node4",
+     "08:01:00.307  node0  missed heartbeat 3/3 from leader node4",
+     "08:01:00.308  node0  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.310  node0  START ELECTION (leader node4 failed)",
+     "08:01:00.310  node0  send ELECTION to node1",
+     "08:01:00.313  node1  recv ELECTION from node0 -> reply OK",
+     "08:01:00.314  node1  START ELECTION (ELECTION from node0)",
+     "08:01:00.314  node1  send ELECTION to node2",
+     "08:01:00.315  node0  recv OK from node1",
+     "08:01:00.315  node0  send ELECTION to node2",
+     "08:01:00.340  node2  recv ELECTION from node0 -> reply OK",
+     "08:01:00.340  node2  recv ELECTION from node1 -> reply OK",
+     "08:01:00.345  node0  recv OK from node2",
+     "08:01:00.346  node0  send ELECTION to node3",
+     "08:01:00.347  node1  recv OK from node2",
+     "08:01:00.348  node1  send ELECTION to node3",
+     "08:01:00.343  node2  START ELECTION (ELECTION from node0)",
+     "08:01:00.352  node2  send ELECTION to node3",
+     "08:01:00.355  node3  recv ELECTION from node2 -> reply OK",
+     "08:01:00.358  node2  recv OK from node3",
+     "08:01:00.358  node2  send ELECTION to node4",
+     "08:01:00.371  node3  recv ELECTION from node0 -> reply OK",
+     "08:01:00.371  node3  recv ELECTION from node1 -> reply OK",
+     "08:01:00.375  node0  recv OK from node3",
+     "08:01:00.376  node0  send ELECTION to node4",
+     "08:01:00.376  node1  recv OK from node3",
+     "08:01:00.377  node1  send ELECTION to node4",
+     "08:01:00.593  node1  missed heartbeat 3/3 from leader node4",
+     "08:01:00.593  node1  LEADER node4 DETECTED AS FAILED",
+     "08:01:00.865  node2  missed heartbeat 3/3 from leader node4",
+     "08:01:00.865  node2  LEADER node4 DETECTED AS FAILED",
+     "08:01:01.008  node3  no answer from node4 (unreachable)",
+     "08:01:01.009  node3  *** I am the LEADER (node3) -> send COORDINATOR to all",
+     "08:01:01.009  node3  send COORDINATOR to node0",
+     "08:01:01.011  node0  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.012  node3  send COORDINATOR to node1",
+     "08:01:01.014  node1  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.014  node3  send COORDINATOR to node2",
+     "08:01:01.015  node2  recv COORDINATOR from node3 -> leader is node3",
+     "08:01:01.016  node3  send COORDINATOR to node4",
+     "08:01:01.137  TEST   all survivors ['node0', 'node1', 'node2', 'node3'] agree: NEW LEADER = node3 5.38s after the kill  [PASS: highest alive = node3, limit 10 s]"
+    ]
+   },
+   {
+    "detect_s": 4.6490000000012515,
+    "leader_s": 6.298000000002503,
+    "agree_s": 6.436000000001513,
+    "lines": 44,
+    "key": [
+     "08:01:04.138  TEST   KILLING leader node3 (pid 16160) with SIGKILL/TerminateProcess",
+     "08:01:08.785  node0  missed heartbeat 3/3 from leader node3",
+     "08:01:08.787  node0  LEADER node3 DETECTED AS FAILED",
+     "08:01:09.103  node1  missed heartbeat 3/3 from leader node3",
+     "08:01:09.105  node1  LEADER node3 DETECTED AS FAILED",
+     "08:01:09.328  node2  missed heartbeat 3/3 from leader node3",
+     "08:01:09.329  node2  LEADER node3 DETECTED AS FAILED",
+     "08:01:10.436  node2  *** I am the LEADER (node2) -> send COORDINATOR to all",
+     "08:01:10.437  node0  recv COORDINATOR from node2 -> leader is node2",
+     "08:01:10.439  node1  recv COORDINATOR from node2 -> leader is node2",
+     "08:01:10.574  TEST   all survivors ['node0', 'node1', 'node2'] agree: NEW LEADER = node2 6.44s after the kill  [PASS: highest alive = node2, limit 10 s]"
+    ],
+    "block": [
+     "08:01:04.138  TEST   KILLING leader node3 (pid 16160) with SIGKILL/TerminateProcess",
+     "08:01:05.163  node0  missed heartbeat 1/3 from leader node3",
+     "08:01:05.481  node1  missed heartbeat 1/3 from leader node3",
+     "08:01:05.705  node2  missed heartbeat 1/3 from leader node3",
+     "08:01:06.972  node0  missed heartbeat 2/3 from leader node3",
+     "08:01:07.294  node1  missed heartbeat 2/3 from leader node3",
+     "08:01:07.519  node2  missed heartbeat 2/3 from leader node3",
+     "08:01:08.785  node0  missed heartbeat 3/3 from leader node3",
+     "08:01:08.787  node0  LEADER node3 DETECTED AS FAILED",
+     "08:01:08.788  node0  START ELECTION (leader node3 failed)",
+     "08:01:08.789  node0  send ELECTION to node1",
+     "08:01:08.802  node1  recv ELECTION from node0 -> reply OK",
+     "08:01:08.804  node1  START ELECTION (ELECTION from node0)",
+     "08:01:08.805  node1  send ELECTION to node2",
+     "08:01:08.805  node0  recv OK from node1",
+     "08:01:08.805  node0  send ELECTION to node2",
+     "08:01:08.807  node2  recv ELECTION from node1 -> reply OK",
+     "08:01:08.808  node1  recv OK from node2",
+     "08:01:08.809  node1  send ELECTION to node3",
+     "08:01:08.808  node2  START ELECTION (ELECTION from node1)",
+     "08:01:08.815  node2  send ELECTION to node3",
+     "08:01:08.816  node2  recv ELECTION from node0 -> reply OK",
+     "08:01:08.818  node0  recv OK from node2",
+     "08:01:08.818  node0  send ELECTION to node3",
+     "08:01:09.103  node1  missed heartbeat 3/3 from leader node3",
+     "08:01:09.105  node1  LEADER node3 DETECTED AS FAILED",
+     "08:01:09.328  node2  missed heartbeat 3/3 from leader node3",
+     "08:01:09.329  node2  LEADER node3 DETECTED AS FAILED",
+     "08:01:09.615  node1  no answer from node3 (unreachable)",
+     "08:01:09.615  node1  send ELECTION to node4",
+     "08:01:09.615  node2  no answer from node3 (unreachable)",
+     "08:01:09.621  node2  send ELECTION to node4",
+     "08:01:09.631  node0  no answer from node3 (unreachable)",
+     "08:01:09.631  node0  send ELECTION to node4",
+     "08:01:10.430  node1  no answer from node4 (unreachable)",
+     "08:01:10.429  node2  no answer from node4 (unreachable)",
+     "08:01:10.436  node2  *** I am the LEADER (node2) -> send COORDINATOR to all",
+     "08:01:10.436  node2  send COORDINATOR to node0",
+     "08:01:10.437  node0  recv COORDINATOR from node2 -> leader is node2",
+     "08:01:10.438  node2  send COORDINATOR to node1",
+     "08:01:10.439  node1  recv COORDINATOR from node2 -> leader is node2",
+     "08:01:10.440  node2  send COORDINATOR to node3",
+     "08:01:10.445  node0  no answer from node4 (unreachable)",
+     "08:01:10.574  TEST   all survivors ['node0', 'node1', 'node2'] agree: NEW LEADER = node2 6.44s after the kill  [PASS: highest alive = node2, limit 10 s]"
+    ]
+   }
+  ],
+  "log_lines": 185,
+  "before_lines": 80,
+  "before_excerpt": [
+   "08:00:49.304  node0  UP on port 9000 (pid 17728)",
+   "08:00:49.588  node1  UP on port 9001 (pid 17800)",
+   "08:00:49.808  node0  START ELECTION (node started)",
+   "08:00:49.808  node0  send ELECTION to node1",
+   "08:00:49.827  node1  recv ELECTION from node0 -> reply OK",
+   "08:00:49.828  node1  START ELECTION (ELECTION from node0)",
+   "...",
+   "08:00:51.053  node4  send COORDINATOR to node0",
+   "08:00:51.066  node0  recv COORDINATOR from node4 -> leader is node4",
+   "08:00:51.068  node4  send COORDINATOR to node1",
+   "08:00:51.081  node1  recv COORDINATOR from node4 -> leader is node4",
+   "08:00:51.083  node4  send COORDINATOR to node2",
+   "08:00:51.098  node2  recv COORDINATOR from node4 -> leader is node4",
+   "08:00:51.099  node4  send COORDINATOR to node3",
+   "08:00:51.114  node3  recv COORDINATOR from node4 -> leader is node4",
+   "08:00:52.734  TEST   cluster of 5 nodes converged: leader = node4 (pids [17728, 17800, 17768, 16160, 1804])"
+  ]
+ },
+ "p3": {
+  "metrics": {
+   "naive": {
+    "roll": "SP23-BCS-066",
+    "version": "naive",
+    "image_size": "4096x4096",
+    "gpu": "T4",
+    "kernel_ms": 2.097,
+    "speedup_vs_naive": 1.0
+   },
+   "optimized": {
+    "roll": "SP23-BCS-066",
+    "version": "optimized",
+    "image_size": "4096x4096",
+    "gpu": "T4",
+    "kernel_ms": 1.19,
+    "speedup_vs_naive": 1.76
+   },
+   "async": {
+    "roll": "SP23-BCS-066",
+    "version": "async",
+    "image_size": "4096x4096",
+    "gpu": "T4",
+    "kernel_ms": 1.091,
+    "speedup_vs_naive": 1.92,
+    "async_ms": 2.241
+   }
+  },
+  "all": {
+   "naive": {
+    "KERNEL_MS": "2.0970",
+    "TOTAL_MS": "21.7924",
+    "max_diff": 0
+   },
+   "optimized": {
+    "KERNEL_MS": "1.1903",
+    "TOTAL_MS": "18.5064",
+    "max_diff": 0
+   },
+   "async": {
+    "KERNEL_MS": "1.0915",
+    "ASYNC_MS": "2.2412",
+    "SERIAL_MS": "4.0228",
+    "max_diff": 0
+   }
+  },
+  "ptxas": "===== nvcc -O3 -arch=sm_75 -Xptxas -v naive.cu\nptxas info    : 0 bytes gmem\nptxas info    : Compiling entry function '_Z10blur_naivePKhPhii' for 'sm_75'\nptxas info    : Function properties for _Z10blur_naivePKhPhii\n    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads\nptxas info    : Used 56 registers, used 0 barriers, 376 bytes cmem[0]\nptxas info    : Compile time = 77.974 ms\n\n===== nvcc -O3 -arch=sm_75 -Xptxas -v optimized.cu\nptxas info    : 0 bytes gmem\nptxas info    : Compiling entry function '_Z10blur_tiledPKhPhiiii' for 'sm_75'\nptxas info    : Function properties for _Z10blur_tiledPKhPhiiii\n    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads\nptxas info    : Used 29 registers, used 1 barriers, 1440 bytes smem, 384 bytes cmem[0]\nptxas info    : Compile time = 15.110 ms\n\n===== nvcc -O3 -arch=sm_75 -Xptxas -v async.cu\nptxas info    : 0 bytes gmem\nptxas info    : Compiling entry function '_Z10blur_tiledPKhPhiiii' for 'sm_75'\nptxas info    : Function properties for _Z10blur_tiledPKhPhiiii\n    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads\nptxas info    : Used 29 registers, used 1 barriers, 1440 bytes smem, 384 bytes cmem[0]\nptxas info    : Compile time = 14.167 ms\n",
+  "screenshot": false,
+  "ptxas_img": true
+ },
+ "p4": {
+  "edge": {
+   "label": "edge",
+   "host": "NULL-VOID",
+   "os": "Windows-11-10.0.26300-SP0",
+   "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+   "logical_cpus": 12,
+   "compute_s_1_thread": 0.338,
+   "compute_s_all_threads": 0.066,
+   "checksum": 2122184174
+  },
+  "cloud": {
+   "label": "cloud",
+   "host": "7b004c6f2db5",
+   "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+   "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "logical_cpus": 4,
+   "compute_s_1_thread": 0.5702,
+   "compute_s_all_threads": 0.2893,
+   "checksum": 2122184174
+  },
+  "upload": {
+   "target": "kaggle",
+   "method": "Kaggle dataset upload over HTTPS (kaggle CLI)",
+   "dataset": "shahmeerali01/pdc-a234-img-sp23-bcs-066",
+   "bytes": 16777216,
+   "upload_s_best": 184.05,
+   "upload_s_mean": 192.45,
+   "mb_per_s": 0.09
+  }
+ },
+ "p5": {
+  "runs": {
+   "1": [
+    32.26,
+    55.71,
+    55.08
+   ],
+   "2": [
+    33.36,
+    33.7,
+    34.11
+   ]
+  },
+  "median": {
+   "1": 55.08,
+   "2": 33.7
+  },
+  "executors": {
+   "1": [
+    "0:16",
+    "0:16",
+    "0:16"
+   ],
+   "2": [
+    "1:8;0:8",
+    "1:8;0:8",
+    "1:8;0:8"
+   ]
+  },
+  "speedup": 1.634421364985163,
+  "metrics": [
+   {
+    "roll": "SP23-BCS-066",
+    "workers": 1,
+    "elapsed_seconds": 55.08,
+    "top_path": "/about",
+    "top_count": 63094
+   },
+   {
+    "roll": "SP23-BCS-066",
+    "workers": 2,
+    "elapsed_seconds": 33.7,
+    "top_path": "/about",
+    "top_count": 63094
+   }
+  ],
+  "top": [
+   [
+    "/about",
+    63094
+   ],
+   [
+    "/images/logo.png",
+    62771
+   ],
+   [
+    "/index.html",
+    62515
+   ],
+   [
+    "/favicon.ico",
+    62462
+   ],
+   [
+    "/checkout",
+    62439
+   ],
+   [
+    "/api/items",
+    62330
+   ],
+   [
+    "/login",
+    62304
+   ],
+   [
+    "/api/search",
+    62085
+   ]
+  ],
+  "ui_shots": [
+   "spark_ui_1_master.png",
+   "spark_ui_2_executors.png"
+  ]
+ }
+}

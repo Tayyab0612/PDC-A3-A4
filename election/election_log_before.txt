@@ -1,0 +1,80 @@
+08:00:49.304  node0  UP on port 9000 (pid 17728)
+08:00:49.588  node1  UP on port 9001 (pid 17800)
+08:00:49.808  node0  START ELECTION (node started)
+08:00:49.808  node0  send ELECTION to node1
+08:00:49.827  node1  recv ELECTION from node0 -> reply OK
+08:00:49.828  node1  START ELECTION (ELECTION from node0)
+08:00:49.828  node1  send ELECTION to node2
+08:00:49.828  node0  recv OK from node1
+08:00:49.829  node0  send ELECTION to node2
+08:00:49.900  node2  UP on port 9002 (pid 17768)
+08:00:50.241  node3  UP on port 9003 (pid 16160)
+08:00:50.349  node2  recv ELECTION from node1 -> reply OK
+08:00:50.350  node2  recv ELECTION from node0 -> reply OK
+08:00:50.352  node1  recv OK from node2
+08:00:50.351  node2  START ELECTION (ELECTION from node1)
+08:00:50.354  node2  send ELECTION to node3
+08:00:50.352  node1  send ELECTION to node3
+08:00:50.353  node0  recv OK from node2
+08:00:50.360  node0  send ELECTION to node3
+08:00:50.363  node3  recv ELECTION from node2 -> reply OK
+08:00:50.364  node3  recv ELECTION from node0 -> reply OK
+08:00:50.366  node2  recv OK from node3
+08:00:50.366  node2  send ELECTION to node4
+08:00:50.365  node3  START ELECTION (ELECTION from node2)
+08:00:50.368  node3  send ELECTION to node4
+08:00:50.368  node0  recv OK from node3
+08:00:50.373  node0  send ELECTION to node4
+08:00:50.381  node3  recv ELECTION from node1 -> reply OK
+08:00:50.382  node1  recv OK from node3
+08:00:50.382  node1  send ELECTION to node4
+08:00:50.549  node4  UP on port 9004 (pid 1804)
+08:00:50.878  node4  recv ELECTION from node2 -> reply OK
+08:00:50.879  node4  START ELECTION (ELECTION from node2)
+08:00:50.880  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+08:00:50.881  node4  send COORDINATOR to node0
+08:00:50.880  node2  recv OK from node4
+08:00:50.890  node4  recv ELECTION from node0 -> reply OK
+08:00:50.891  node4  recv ELECTION from node1 -> reply OK
+08:00:50.891  node0  recv OK from node4
+08:00:50.891  node4  START ELECTION (ELECTION from node0)
+08:00:50.892  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+08:00:50.892  node1  recv OK from node4
+08:00:50.892  node4  send COORDINATOR to node0
+08:00:50.905  node4  recv ELECTION from node3 -> reply OK
+08:00:50.905  node0  recv COORDINATOR from node4 -> leader is node4
+08:00:50.905  node4  START ELECTION (ELECTION from node3)
+08:00:50.906  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+08:00:50.906  node4  send COORDINATOR to node0
+08:00:50.906  node4  send COORDINATOR to node1
+08:00:50.907  node0  recv COORDINATOR from node4 -> leader is node4
+08:00:50.908  node4  send COORDINATOR to node1
+08:00:50.906  node3  recv OK from node4
+08:00:50.921  node0  recv COORDINATOR from node4 -> leader is node4
+08:00:50.922  node4  send COORDINATOR to node1
+08:00:50.921  node1  recv COORDINATOR from node4 -> leader is node4
+08:00:50.921  node1  recv COORDINATOR from node4 -> leader is node4
+08:00:50.927  node4  send COORDINATOR to node2
+08:00:50.928  node4  send COORDINATOR to node2
+08:00:50.929  node2  recv COORDINATOR from node4 -> leader is node4
+08:00:50.929  node2  recv COORDINATOR from node4 -> leader is node4
+08:00:50.930  node4  send COORDINATOR to node3
+08:00:50.930  node4  send COORDINATOR to node3
+08:00:50.931  node3  recv COORDINATOR from node4 -> leader is node4
+08:00:50.937  node1  recv COORDINATOR from node4 -> leader is node4
+08:00:50.938  node4  send COORDINATOR to node2
+08:00:50.953  node2  recv COORDINATOR from node4 -> leader is node4
+08:00:50.955  node4  send COORDINATOR to node3
+08:00:50.953  node3  recv COORDINATOR from node4 -> leader is node4
+08:00:50.956  node3  recv COORDINATOR from node4 -> leader is node4
+08:00:51.051  node4  START ELECTION (node started)
+08:00:51.052  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+08:00:51.053  node4  send COORDINATOR to node0
+08:00:51.066  node0  recv COORDINATOR from node4 -> leader is node4
+08:00:51.068  node4  send COORDINATOR to node1
+08:00:51.081  node1  recv COORDINATOR from node4 -> leader is node4
+08:00:51.083  node4  send COORDINATOR to node2
+08:00:51.098  node2  recv COORDINATOR from node4 -> leader is node4
+08:00:51.099  node4  send COORDINATOR to node3
+08:00:51.114  node3  recv COORDINATOR from node4 -> leader is node4
+08:00:52.734  TEST   cluster of 5 nodes converged: leader = node4 (pids [17728, 17800, 17768, 16160, 1804])

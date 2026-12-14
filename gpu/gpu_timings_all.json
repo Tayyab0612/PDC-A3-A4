@@ -1,0 +1,18 @@
+{
+  "naive": {
+    "KERNEL_MS": "2.0970",
+    "TOTAL_MS": "21.7924",
+    "max_diff": 0
+  },
+  "optimized": {
+    "KERNEL_MS": "1.1903",
+    "TOTAL_MS": "18.5064",
+    "max_diff": 0
+  },
+  "async": {
+    "KERNEL_MS": "1.0915",
+    "ASYNC_MS": "2.2412",
+    "SERIAL_MS": "4.0228",
+    "max_diff": 0
+  }
+}
